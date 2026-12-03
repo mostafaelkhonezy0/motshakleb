@@ -3,9 +3,17 @@ function fix(tabId) {
   chrome.tabs.sendMessage(tabId, { motshakleb: 'fix' }, () => {
     if (chrome.runtime.lastError) {
       // الصفحة كانت مفتوحة قبل التثبيت: نحقن السكربت ونعيد المحاولة
-      chrome.scripting.executeScript({ target: { tabId, allFrames: true }, files: ['content.js'] }, () => {
-        if (!chrome.runtime.lastError) setTimeout(() => chrome.tabs.sendMessage(tabId, { motshakleb: 'fix' }, () => void chrome.runtime.lastError), 100);
-      });
+      const retry = () => setTimeout(() => chrome.tabs.sendMessage(tabId, { motshakleb: 'fix' }, () => void chrome.runtime.lastError), 100);
+      if (chrome.scripting && chrome.scripting.executeScript) {
+        chrome.scripting.executeScript({ target: { tabId, allFrames: true }, files: ['content.js'] }, () => {
+          if (!chrome.runtime.lastError) retry();
+        });
+      } else {
+        // Firefox (manifest v2)
+        chrome.tabs.executeScript(tabId, { file: 'content.js', allFrames: true }, () => {
+          if (!chrome.runtime.lastError) retry();
+        });
+      }
     }
   });
 }

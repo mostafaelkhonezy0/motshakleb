@@ -27,7 +27,9 @@
 
 | النسخة | بتشتغل فين | ملف التحميل |
 |---|---|---|
-| **إضافة كروم** | Chrome وEdge وBrave على ويندوز وماك | `motshakleb-chrome-extension.zip` |
+| **إضافة Chromium** | Chrome وEdge وBrave وOpera وVivaldi | `motshakleb-chrome-extension.zip` |
+| **إضافة Firefox** | Firefox | `motshakleb-firefox.xpi` |
+| **إضافة Safari** | Safari على الماك (غير موقّعة، التفاصيل تحت) | `Motshakleb-Safari.zip` أو `Motshakleb-Safari-Xcode-project.zip` |
 | **برنامج ويندوز** | كل برامج ويندوز | `Motshakleb-Windows.exe` |
 | **برنامج ماك** | كل برامج الماك | `Motshakleb-Mac.zip` |
 | سكربت ويندوز (القديم) | محتاج AutoHotkey v2 | `Motshakleb.ahk` |
@@ -100,7 +102,8 @@
 
 ## للمطورين
 
-- `chrome-extension/`: إضافة Manifest V3.
+- `chrome-extension/`: كود الإضافة (Manifest V3). `scripts/build-extensions.py` بيبني zip لمتصفحات Chromium وملف Firefox `.xpi` (Manifest V2)، وCI بيحوّلها لـ Safari.
+- `tests/`: `chromium_test.py` (Chrome حقيقي) و`browser_test.py` (Firefox حقيقي) بيكتبوا الكلام ويضغطوا الاختصار.
 - `windows/app/`: برنامج ويندوز بلغة Go مع اختبارات للمحوّل (`go test ./core`).
 - `mac/`: برنامج ماك بلغة Swift.
 - `.github/workflows/build.yml`: بيبني التلاتة، ولما تعمل tag لإصدار بيرفعهم في الـ Release.
