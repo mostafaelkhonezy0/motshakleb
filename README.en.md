@@ -11,9 +11,11 @@ Arabic ⇄ English. Everything runs on your device.
 [![Build](https://img.shields.io/github/actions/workflow/status/mostafaelkhonezy0/motshakleb/build.yml?style=flat-square&label=build)](../../actions)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square)](LICENSE)
 
-[![Chrome extension](https://img.shields.io/badge/⬇_Chrome_extension-35b2f2?style=for-the-badge)](../../releases/latest/download/motshakleb-chrome-extension.zip)
-[![Windows app](https://img.shields.io/badge/⬇_Windows_app-1b8fd6?style=for-the-badge)](../../releases/latest/download/Motshakleb-Windows.exe)
-[![Mac app](https://img.shields.io/badge/⬇_Mac_app-111111?style=for-the-badge)](../../releases/latest/download/Motshakleb-Mac.dmg)
+<p align="center"><a href="https://github.com/mostafaelkhonezy0/motshakleb/releases/latest/download/Motshakleb-Windows.exe"><img src="assets/buttons/btn-windows.png" alt="Windows" width="250"></a> <a href="https://github.com/mostafaelkhonezy0/motshakleb/releases/latest/download/Motshakleb-Mac.dmg"><img src="assets/buttons/btn-mac.png" alt="Mac" width="250"></a></p>
+
+<p align="center"><a href="https://github.com/mostafaelkhonezy0/motshakleb/releases/latest/download/motshakleb-chrome-extension.zip"><img src="assets/buttons/btn-chrome.png" alt="Chrome" width="165"></a> <a href="https://github.com/mostafaelkhonezy0/motshakleb/releases/latest/download/motshakleb-chrome-extension.zip"><img src="assets/buttons/btn-edge.png" alt="Edge" width="165"></a> <a href="https://github.com/mostafaelkhonezy0/motshakleb/releases/latest/download/motshakleb-chrome-extension.zip"><img src="assets/buttons/btn-brave.png" alt="Brave" width="165"></a> <a href="https://github.com/mostafaelkhonezy0/motshakleb/releases/latest/download/motshakleb-chrome-extension.zip"><img src="assets/buttons/btn-opera.png" alt="Opera" width="165"></a> <a href="https://github.com/mostafaelkhonezy0/motshakleb/releases/latest/download/motshakleb-chrome-extension.zip"><img src="assets/buttons/btn-vivaldi.png" alt="Vivaldi" width="165"></a></p>
+
+<p align="center"><a href="https://github.com/mostafaelkhonezy0/motshakleb/releases/latest/download/motshakleb-firefox.xpi"><img src="assets/buttons/btn-firefox.png" alt="Firefox" width="165"></a> <a href="https://github.com/mostafaelkhonezy0/motshakleb/releases/latest/download/Motshakleb-Safari.zip"><img src="assets/buttons/btn-safari.png" alt="Safari" width="165"></a></p>
 
 [العربية](README.md) · [All releases](../../releases) · [Report an issue](../../issues)
 
