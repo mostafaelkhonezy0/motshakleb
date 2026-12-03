@@ -7,12 +7,12 @@
 **كتبت بلغة الكيبورد الغلط؟ اضغط اختصار واحد والكلام يتصلّح لوحده.**
 عربي ⇄ إنجليزي. كل حاجة بتشتغل على جهازك.
 
-[![Latest release](https://img.shields.io/github/v/release/mostafaelkhonezy0/motshakleb?style=flat-square&color=ff5e4d&label=release)](../../releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/mostafaelkhonezy0/motshakleb?style=flat-square&color=35b2f2&label=release)](../../releases/latest)
 [![Build](https://img.shields.io/github/actions/workflow/status/mostafaelkhonezy0/motshakleb/build.yml?style=flat-square&label=build)](../../actions)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square)](LICENSE)
 
-[![Chrome extension](https://img.shields.io/badge/⬇_Chrome_extension-ff5e4d?style=for-the-badge)](../../releases/latest/download/motshakleb-chrome-extension.zip)
-[![Windows app](https://img.shields.io/badge/⬇_Windows_app-5b4bdb?style=for-the-badge)](../../releases/latest/download/Motshakleb-Windows.exe)
+[![Chrome extension](https://img.shields.io/badge/⬇_Chrome_extension-35b2f2?style=for-the-badge)](../../releases/latest/download/motshakleb-chrome-extension.zip)
+[![Windows app](https://img.shields.io/badge/⬇_Windows_app-1b8fd6?style=for-the-badge)](../../releases/latest/download/Motshakleb-Windows.exe)
 [![Mac app](https://img.shields.io/badge/⬇_Mac_app-111111?style=for-the-badge)](../../releases/latest/download/Motshakleb-Mac.zip)
 
 [English](README.en.md) · [كل الإصدارات](../../releases) · [بلّغ عن مشكلة](../../issues)
@@ -32,7 +32,6 @@
 | **إضافة Safari** | Safari على الماك (غير موقّعة، التفاصيل تحت) | `Motshakleb-Safari.zip` أو `Motshakleb-Safari-Xcode-project.zip` |
 | **برنامج ويندوز** | كل برامج ويندوز | `Motshakleb-Windows.exe` |
 | **برنامج ماك** | كل برامج الماك | `Motshakleb-Mac.zip` |
-| سكربت ويندوز (القديم) | محتاج AutoHotkey v2 | `Motshakleb.ahk` |
 
 كل الملفات في صفحة [الإصدارات](../../releases).
 
@@ -68,8 +67,6 @@
 3. اسمح بصلاحية **Accessibility** لما الماك يطلبها (System Settings ثم Privacy & Security ثم Accessibility). البرنامج محتاجها عشان ينسخ ويلصق.
 4. اضغط `Ctrl + \` أو `Cmd + \` في أي برنامج. وفي أيقونة الشريط تقدر تخليه يشتغل مع تسجيل الدخول.
 
-### سكربت ويندوز القديم (AutoHotkey)
-نزّل [AutoHotkey **v2**](https://www.autohotkey.com) واضغط دبل كليك على `Motshakleb.ahk`. فاضل للي بيفضّله. السكربت بيتجاهل `chrome.exe` عشان الكلام ما يتحولش مرتين لو الإضافة متركبة، وتقدر تغيّر ده بـ `excludedApps := []` في أول الملف.
 
 ## خريطة الحروف
 

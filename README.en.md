@@ -7,12 +7,12 @@
 **Typed in the wrong keyboard layout? Press one shortcut and the text fixes itself.**
 Arabic ⇄ English. Everything runs on your device.
 
-[![Latest release](https://img.shields.io/github/v/release/mostafaelkhonezy0/motshakleb?style=flat-square&color=ff5e4d&label=release)](../../releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/mostafaelkhonezy0/motshakleb?style=flat-square&color=35b2f2&label=release)](../../releases/latest)
 [![Build](https://img.shields.io/github/actions/workflow/status/mostafaelkhonezy0/motshakleb/build.yml?style=flat-square&label=build)](../../actions)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square)](LICENSE)
 
-[![Chrome extension](https://img.shields.io/badge/⬇_Chrome_extension-ff5e4d?style=for-the-badge)](../../releases/latest/download/motshakleb-chrome-extension.zip)
-[![Windows app](https://img.shields.io/badge/⬇_Windows_app-5b4bdb?style=for-the-badge)](../../releases/latest/download/Motshakleb-Windows.exe)
+[![Chrome extension](https://img.shields.io/badge/⬇_Chrome_extension-35b2f2?style=for-the-badge)](../../releases/latest/download/motshakleb-chrome-extension.zip)
+[![Windows app](https://img.shields.io/badge/⬇_Windows_app-1b8fd6?style=for-the-badge)](../../releases/latest/download/Motshakleb-Windows.exe)
 [![Mac app](https://img.shields.io/badge/⬇_Mac_app-111111?style=for-the-badge)](../../releases/latest/download/Motshakleb-Mac.zip)
 
 [العربية](README.md) · [All releases](../../releases) · [Report an issue](../../issues)
@@ -32,7 +32,6 @@ Arabic ⇄ English. Everything runs on your device.
 | **Safari extension** | Safari on Mac (unsigned, see below) | `Motshakleb-Safari.zip` or `Motshakleb-Safari-Xcode-project.zip` |
 | **Windows app** | Every Windows program | `Motshakleb-Windows.exe` |
 | **Mac app** | Every Mac program | `Motshakleb-Mac.zip` |
-| Windows script (old) | Needs AutoHotkey v2 | `Motshakleb.ahk` |
 
 All files are on the [Releases](../../releases) page.
 
@@ -68,8 +67,6 @@ Windows may show a SmartScreen warning for a new unsigned app: choose **More inf
 3. Allow **Accessibility** when macOS asks (System Settings, Privacy & Security, Accessibility). The app needs it to copy and paste for you.
 4. Press `Ctrl + \` or `Cmd + \` in any program. The menu bar icon lets you start it at login.
 
-### Old Windows script (AutoHotkey)
-Install [AutoHotkey **v2**](https://www.autohotkey.com) and double-click `Motshakleb.ahk`. It is kept for people who prefer it. The script ignores `chrome.exe` by default so text is not converted twice when the extension is installed. Set `excludedApps := []` at the top to change that.
 
 ## Layout map
 
