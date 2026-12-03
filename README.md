@@ -12,6 +12,8 @@
 
 [![تنزيل إضافة كروم](https://img.shields.io/badge/⬇_Chrome_extension-ff5e4d?style=for-the-badge)](../../releases/latest/download/motshakleb-chrome-extension.zip)
 [![تنزيل نسخة ويندوز](https://img.shields.io/badge/⬇_Windows_script-5b4bdb?style=for-the-badge)](../../releases/latest/download/Motshakleb.ahk)
+[![تنزيل برنامج ويندوز](https://img.shields.io/badge/⬇_Windows_app_(.exe)-5b4bdb?style=for-the-badge)](../../releases/latest/download/Motshakleb-Windows.exe)
+[![تنزيل برنامج ماك](https://img.shields.io/badge/⬇_Mac_app-111111?style=for-the-badge)](../../releases/latest/download/Motshakleb-Mac.zip)
 
 [English](README.en.md) · [كل الإصدارات](../../releases) · [بلّغ عن مشكلة](../../issues)
 
@@ -133,3 +135,11 @@
 [MIT](LICENSE)
 
 </div>
+
+
+## برامج مستقلة (من غير AutoHotkey)
+
+- **ويندوز:** نزّل `Motshakleb-Windows.exe` وشغّله. بيقعد في الـ tray وبيشتغل مع الويندوز تلقائي (كليك يمين على الأيقونة للإيقاف أو الخروج)، والاختصار `Ctrl + \` في أي برنامج.
+- **ماك:** نزّل `Motshakleb-Mac.zip` وفك الضغط وحط `Motshakleb.app` في Applications. أول مرة كليك يمين وOpen. اسمح بصلاحية **Accessibility** لما الماك يطلبها. الاختصار `Ctrl + \` أو `Cmd + \`.
+- **إضافة المتصفح للماك:** نفس فولدر `chrome-extension` بيشتغل على Chrome وEdge وBrave على الماك (`Cmd + \` أو `Ctrl + \`)، وفيه كمان "متشقلب: صلّح الكلام" في قايمة كليك يمين.
+- لو إضافة كروم "مش بتعمل حاجة": اعمل Refresh للصفحة بعد التثبيت، وهي مش بتشتغل في صفحات `chrome://` ولا متجر كروم.
