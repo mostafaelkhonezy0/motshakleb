@@ -52,9 +52,12 @@ jobs:
           rm Motshakleb.iconset/tmp_*.png
           iconutil -c icns Motshakleb.iconset -o Motshakleb.app/Contents/Resources/Motshakleb.icns
           codesign --force --deep --sign - Motshakleb.app
-          ditto -c -k --keepParent Motshakleb.app ../Motshakleb-Mac.zip
+          mkdir dmgroot
+          cp -R Motshakleb.app dmgroot/
+          ln -s /Applications dmgroot/Applications
+          hdiutil create -volname Motshakleb -srcfolder dmgroot -ov -format UDZO ../Motshakleb-Mac.dmg
       - uses: actions/upload-artifact@v4
-        with: { name: Motshakleb-Mac, path: Motshakleb-Mac.zip }
+        with: { name: Motshakleb-Mac, path: Motshakleb-Mac.dmg }
 
   extension:
     runs-on: ubuntu-latest
