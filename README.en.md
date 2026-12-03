@@ -27,7 +27,9 @@ Arabic ⇄ English. Everything runs on your device.
 
 | Version | Where it works | Download |
 |---|---|---|
-| **Chrome extension** | Chrome, Edge, Brave on Windows and Mac | `motshakleb-chrome-extension.zip` |
+| **Chromium extension** | Chrome, Edge, Brave, Opera, Vivaldi (Windows, Mac, Linux) | `motshakleb-chrome-extension.zip` |
+| **Firefox extension** | Firefox (Windows, Mac, Linux) | `motshakleb-firefox.xpi` |
+| **Safari extension** | Safari on Mac (unsigned, see below) | `Motshakleb-Safari.zip` or `Motshakleb-Safari-Xcode-project.zip` |
 | **Windows app** | Every Windows program | `Motshakleb-Windows.exe` |
 | **Mac app** | Every Mac program | `Motshakleb-Mac.zip` |
 | Windows script (old) | Needs AutoHotkey v2 | `Motshakleb.ahk` |
@@ -100,7 +102,8 @@ Everything runs locally. There is no network code, and no text is stored or sent
 
 ## For developers
 
-- `chrome-extension/`: Manifest V3 extension.
+- `chrome-extension/`: extension source (Manifest V3). `scripts/build-extensions.py` builds the Chromium zip and the Firefox `.xpi` (Manifest V2); CI also converts it for Safari.
+- `tests/`: `chromium_test.py` (real Chrome) and `browser_test.py` (real Firefox) type text and press the shortcut.
 - `windows/app/`: Windows tray app in Go, with tests for the converter (`go test ./core`).
 - `mac/`: Mac menu bar app in Swift.
 - `.github/workflows/build.yml`: builds all three. Pushing a version tag attaches them to a release.
