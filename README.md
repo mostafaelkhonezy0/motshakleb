@@ -32,7 +32,6 @@
 | **إضافة Safari** | Safari على الماك (غير موقّعة، التفاصيل تحت) | `Motshakleb-Safari.zip` أو `Motshakleb-Safari-Xcode-project.zip` |
 | **برنامج ويندوز** | كل برامج ويندوز | `Motshakleb-Windows.exe` |
 | **برنامج ماك** | كل برامج الماك | `Motshakleb-Mac.zip` |
-| سكربت ويندوز (القديم) | محتاج AutoHotkey v2 | `Motshakleb.ahk` |
 
 كل الملفات في صفحة [الإصدارات](../../releases).
 
@@ -68,8 +67,6 @@
 3. اسمح بصلاحية **Accessibility** لما الماك يطلبها (System Settings ثم Privacy & Security ثم Accessibility). البرنامج محتاجها عشان ينسخ ويلصق.
 4. اضغط `Ctrl + \` أو `Cmd + \` في أي برنامج. وفي أيقونة الشريط تقدر تخليه يشتغل مع تسجيل الدخول.
 
-### سكربت ويندوز القديم (AutoHotkey)
-نزّل [AutoHotkey **v2**](https://www.autohotkey.com) واضغط دبل كليك على `Motshakleb.ahk`. فاضل للي بيفضّله. السكربت بيتجاهل `chrome.exe` عشان الكلام ما يتحولش مرتين لو الإضافة متركبة، وتقدر تغيّر ده بـ `excludedApps := []` في أول الملف.
 
 ## خريطة الحروف
 
