@@ -4,59 +4,70 @@
 
 # Motshakleb ⇄ متشقلب
 
-**Fix text typed with the wrong keyboard layout (Arabic ⇄ English) with one shortcut.**
+**Typed in the wrong keyboard layout? Press one shortcut and the text fixes itself.**
+Arabic ⇄ English. Everything runs on your device.
 
-[![Chrome](https://img.shields.io/badge/Chrome-extension-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](#chrome-extension)
-[![Windows](https://img.shields.io/badge/Windows-AutoHotkey_v2-0078D4?style=flat-square&logo=windows&logoColor=white)](#windows)
+[![Latest release](https://img.shields.io/github/v/release/mostafaelkhonezy0/motshakleb?style=flat-square&color=ff5e4d&label=release)](../../releases/latest)
+[![Build](https://img.shields.io/github/actions/workflow/status/mostafaelkhonezy0/motshakleb/build.yml?style=flat-square&label=build)](../../actions)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square)](LICENSE)
 
-[![Download Chrome extension](https://img.shields.io/badge/⬇_Chrome_extension-ff5e4d?style=for-the-badge)](../../releases/latest/download/motshakleb-chrome-extension.zip)
-[![Download Windows script](https://img.shields.io/badge/⬇_Windows_script-5b4bdb?style=for-the-badge)](../../releases/latest/download/Motshakleb.ahk)
+[![Chrome extension](https://img.shields.io/badge/⬇_Chrome_extension-ff5e4d?style=for-the-badge)](../../releases/latest/download/motshakleb-chrome-extension.zip)
+[![Windows app](https://img.shields.io/badge/⬇_Windows_app-5b4bdb?style=for-the-badge)](../../releases/latest/download/Motshakleb-Windows.exe)
+[![Mac app](https://img.shields.io/badge/⬇_Mac_app-111111?style=for-the-badge)](../../releases/latest/download/Motshakleb-Mac.zip)
 
 [العربية](README.md) · [All releases](../../releases) · [Report an issue](../../issues)
 
 </div>
 
-<img src="assets/demo.png" alt="Before / after" width="100%">
+<img src="assets/demo.png" alt="Before and after" width="100%">
 
-## Versions
+## Pick your version
 
-| Version | Works in | Path |
+<img src="assets/platforms.png" alt="Chrome, Windows and Mac" width="100%">
+
+| Version | Where it works | Download |
 |---|---|---|
-| **Chrome extension** | Chrome / Chromium browsers | [`chrome-extension/`](chrome-extension) |
-| **Windows (system-wide)** | Any Windows app | [`windows/Motshakleb.ahk`](windows/Motshakleb.ahk) |
+| **Chrome extension** | Chrome, Edge, Brave on Windows and Mac | `motshakleb-chrome-extension.zip` |
+| **Windows app** | Every Windows program | `Motshakleb-Windows.exe` |
+| **Mac app** | Every Mac program | `Motshakleb-Mac.zip` |
+| Windows script (old) | Needs AutoHotkey v2 | `Motshakleb.ahk` |
 
-## Download
+All files are on the [Releases](../../releases) page.
 
-Use the buttons above, grab the files from the [Releases](../../releases) page, or use **Code → Download ZIP** for the whole repo.
+## How to use it
+
+1. Type something in the wrong layout, for example `uvfdm`.
+2. Select it, or leave nothing selected to fix the whole field.
+3. Press `Ctrl + \` (on a Mac you can also use `Cmd + \`).
+
+Result: `عربية`. If a program reserves `Ctrl + \`, use `Ctrl + Shift + \`.
 
 ## Install
 
-### <a name="chrome-extension"></a>Chrome extension
-1. Unzip `motshakleb-chrome-extension.zip` (or use the `chrome-extension` folder).
-2. Open `chrome://extensions` and enable **Developer mode**.
-3. Click **Load unpacked** and select the folder containing `manifest.json`.
-4. Type in any field and press `Ctrl + \`.
+### <a name="chrome-extension"></a>Chrome extension (Windows and Mac)
+1. Download `motshakleb-chrome-extension.zip` and unzip it.
+2. Open `chrome://extensions` and turn on **Developer mode**.
+3. Click **Load unpacked** and choose the unzipped folder (the one with `manifest.json`).
+4. Refresh any tab that was already open, then type in a field and press `Ctrl + \`.
 
-With a selection, only the selection is converted. With no selection, the whole field is converted. On non-editable text, select it and press the shortcut: the fixed text is copied to the clipboard.
+Extras: right-click selected text and choose "متشقلب: صلّح الكلام", or use `Ctrl/Cmd + Shift + ,`.
+It does not work on `chrome://` pages, the Chrome Web Store or Google Docs (canvas editor).
 
-Not supported: Google Docs (canvas-based editor), `chrome://` pages, the Chrome Web Store.
+### <a name="windows"></a>Windows app
+1. Download `Motshakleb-Windows.exe` and run it. It lives in the system tray.
+2. It starts with Windows by default. Right-click the tray icon to turn that off or to quit.
+3. Press `Ctrl + \` in any program. The app copies your selection (or selects the whole field), converts it, pastes it back and restores your clipboard.
 
-### <a name="windows"></a>Windows
-1. Install [AutoHotkey **v2**](https://www.autohotkey.com).
-2. Double-click `Motshakleb.ahk` (it appears in the system tray).
-3. Press `Ctrl + \` in any app. It copies the selection (or selects the whole field), converts it, pastes it back and restores your previous clipboard.
+Windows may show a SmartScreen warning for a new unsigned app: choose **More info**, then **Run anyway**. If a program runs as Administrator, run Motshakleb as Administrator too.
 
-Run at startup: press `Win + R`, type `shell:startup`, and put a shortcut to `Motshakleb.ahk` there. To build a standalone `.exe`, use **Ahk2Exe** (installed with AutoHotkey).
+### <a name="mac"></a>Mac app
+1. Download `Motshakleb-Mac.zip`, unzip it and move `Motshakleb.app` to Applications.
+2. The first time, right-click the app and choose **Open**.
+3. Allow **Accessibility** when macOS asks (System Settings, Privacy & Security, Accessibility). The app needs it to copy and paste for you.
+4. Press `Ctrl + \` or `Cmd + \` in any program. The menu bar icon lets you start it at login.
 
-## Shortcuts
-
-- `Ctrl + \`: main shortcut
-- `Ctrl + Shift + \`: alternative when an app reserves `Ctrl + \`
-
-Both work on either backslash key (main one and the extra key next to left Shift).
-
-By default the Windows script ignores `chrome.exe` so text is not converted twice when the extension is installed. Set `excludedApps := []` at the top of the script to change that.
+### Old Windows script (AutoHotkey)
+Install [AutoHotkey **v2**](https://www.autohotkey.com) and double-click `Motshakleb.ahk`. It is kept for people who prefer it. The script ignores `chrome.exe` by default so text is not converted twice when the extension is installed. Set `excludedApps := []` at the top to change that.
 
 ## Layout map
 
@@ -76,19 +87,23 @@ English:  =-0987654321`
 
 - The Arabic `b` key types "لا" (two characters on one key), so it maps back to `b`.
 - Known Shift-layer letters: `H` ⇄ أ, `Y` ⇄ إ, `N` ⇄ آ, `B` ⇄ لآ, `G` ⇄ لأ, `T` ⇄ لإ.
-- Direction is auto-detected: mostly Arabic letters → English, otherwise → Arabic.
+- The direction is detected on its own: mostly Arabic letters become English, anything else becomes Arabic.
 
-## Limitations
+## Limits
 
-- Typing ل then ا as two separate keys (`g`, `h`) looks identical to the `b` key, so converting back yields `b`, not `gh`.
+- Typing ل then ا as two separate keys (`g`, `h`) looks the same as the `b` key, so converting back gives `b`, not `gh`.
 - Other Shift-layer symbols are not mapped yet.
-- Windows: if an app runs as Administrator, run the script as Administrator too.
 
 ## Privacy
 
-Everything runs locally: no network access, and no text is stored or sent anywhere. The code is open for you to review.
+Everything runs locally. There is no network code, and no text is stored or sent anywhere. The code is open for you to read. Chrome shows the extension as able to "read and change data on all sites" because it has to listen for the shortcut on every page. That is how all-sites extensions work.
 
-Note: the Chrome extension has to run on every site to listen for the shortcut and edit the text you choose, so Chrome shows it as able to "read and change data on all sites". That is how all-sites content scripts work; the extension itself contains no network code.
+## For developers
+
+- `chrome-extension/`: Manifest V3 extension.
+- `windows/app/`: Windows tray app in Go, with tests for the converter (`go test ./core`).
+- `mac/`: Mac menu bar app in Swift.
+- `.github/workflows/build.yml`: builds all three. Pushing a version tag attaches them to a release.
 
 ## License
 

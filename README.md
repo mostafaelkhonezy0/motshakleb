@@ -1,135 +1,110 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="متشقلب — Motshakleb" width="100%">
+<img src="assets/banner.png" alt="متشقلب" width="100%">
 
 # متشقلب ⇄ Motshakleb
 
-**بيصلّح الكلام اللي اتكتب بلغة الكيبورد الغلط (عربي ⇄ إنجليزي) بضغطة واحدة.**
+**كتبت بلغة الكيبورد الغلط؟ اضغط اختصار واحد والكلام يتصلّح لوحده.**
+عربي ⇄ إنجليزي. كل حاجة بتشتغل على جهازك.
 
-[![Chrome](https://img.shields.io/badge/Chrome-extension-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](#-إضافة-كروم)
-[![Windows](https://img.shields.io/badge/Windows-AutoHotkey_v2-0078D4?style=flat-square&logo=windows&logoColor=white)](#-نسخة-الكمبيوتر-windows)
+[![آخر إصدار](https://img.shields.io/github/v/release/mostafaelkhonezy0/motshakleb?style=flat-square&color=ff5e4d&label=release)](../../releases/latest)
+[![البناء](https://img.shields.io/github/actions/workflow/status/mostafaelkhonezy0/motshakleb/build.yml?style=flat-square&label=build)](../../actions)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square)](LICENSE)
 
-[![تنزيل إضافة كروم](https://img.shields.io/badge/⬇_Chrome_extension-ff5e4d?style=for-the-badge)](../../releases/latest/download/motshakleb-chrome-extension.zip)
-[![تنزيل نسخة ويندوز](https://img.shields.io/badge/⬇_Windows_script-5b4bdb?style=for-the-badge)](../../releases/latest/download/Motshakleb.ahk)
+[![إضافة كروم](https://img.shields.io/badge/⬇_إضافة_كروم-ff5e4d?style=for-the-badge)](../../releases/latest/download/motshakleb-chrome-extension.zip)
+[![برنامج ويندوز](https://img.shields.io/badge/⬇_برنامج_ويندوز-5b4bdb?style=for-the-badge)](../../releases/latest/download/Motshakleb-Windows.exe)
+[![برنامج ماك](https://img.shields.io/badge/⬇_برنامج_ماك-111111?style=for-the-badge)](../../releases/latest/download/Motshakleb-Mac.zip)
 
 [English](README.en.md) · [كل الإصدارات](../../releases) · [بلّغ عن مشكلة](../../issues)
 
 </div>
 
-<div dir="rtl">
-
-## إزاي بيشتغل؟
-
-اكتب عادي، ولو لقيت الكلام طالع بلغة غلط، حدّده (أو سيب الحقل كله) واضغط **`Ctrl + \`**.
-
 <img src="assets/demo.png" alt="قبل وبعد" width="100%">
 
-| اللي اتكتب | بعد التصحيح |
-|---|---|
-| `uvfdm` | عربية |
-| `ثىلمهسا` | english |
-| `عربية` | uvfdm |
-| `english` | ثىلمهسا |
+## اختار نسختك
 
-الاتجاه بيتحدد لوحده: لو أغلب الحروف عربي بيتحوّل لإنجليزي، والعكس.
+<img src="assets/platforms.png" alt="كروم وويندوز وماك" width="100%">
 
-## النسخ المتاحة
-
-| النسخة | بتشتغل فين | تنزيل |
+| النسخة | بتشتغل فين | ملف التحميل |
 |---|---|---|
-| 🌐 **إضافة كروم** | Chrome وأي متصفح مبني على Chromium (Edge, Brave ...) | [`motshakleb-chrome-extension.zip`](../../releases/latest/download/motshakleb-chrome-extension.zip) |
-| 🖥️ **نسخة الكمبيوتر** | كل برامج Windows (وورد، تيليجرام، VS Code ...) | [`Motshakleb.ahk`](../../releases/latest/download/Motshakleb.ahk) |
+| **إضافة كروم** | Chrome وEdge وBrave على ويندوز وماك | `motshakleb-chrome-extension.zip` |
+| **برنامج ويندوز** | كل برامج ويندوز | `Motshakleb-Windows.exe` |
+| **برنامج ماك** | كل برامج الماك | `Motshakleb-Mac.zip` |
+| سكربت ويندوز (القديم) | محتاج AutoHotkey v2 | `Motshakleb.ahk` |
 
-> لو الروابط ما اشتغلتش، اتأكد إن فيه إصدار منشور في صفحة [Releases](../../releases)، أو اضغط **Code ← Download ZIP** ونزّل المشروع كله.
+كل الملفات في صفحة [الإصدارات](../../releases).
 
-## 🌐 إضافة كروم
+## طريقة الاستخدام
 
-1. نزّل `motshakleb-chrome-extension.zip` وفك ضغطه.
-2. افتح `chrome://extensions` وشغّل **Developer mode** (وضع المطور) من فوق.
-3. اضغط **Load unpacked** واختار الفولدر اللي فيه ملف `manifest.json`.
-4. اكتب في أي حقل واضغط `Ctrl + \`.
+1. اكتب كلام باللغة الغلط، مثلاً `uvfdm`.
+2. حدده، أو سيب الحقل من غير تحديد وهيتصلح كله.
+3. اضغط `Ctrl + \` (وعلى الماك ممكن `Cmd + \`).
 
-<details>
-<summary>تفاصيل الاستخدام</summary>
+النتيجة: `عربية`. لو برنامج حاجز `Ctrl + \` استخدم `Ctrl + Shift + \`.
 
-- لو فيه نص محدد: بيتحوّل المحدد بس.
-- لو مفيش تحديد: بيتحوّل الحقل كله.
-- لو النص مش في حقل كتابة: حدّده واضغط الاختصار، وهيتنسخ النص المصلّح في الكليببورد.
-- **مش بتشتغل في:** Google Docs (الكتابة فيه على canvas)، وصفحات `chrome://`، ومتجر كروم.
+## التثبيت
 
-</details>
+### <a name="chrome-extension"></a>إضافة كروم (ويندوز وماك)
+1. نزّل `motshakleb-chrome-extension.zip` وفك الضغط.
+2. افتح `chrome://extensions` وشغّل **Developer mode**.
+3. اضغط **Load unpacked** واختار الفولدر اللي فيه `manifest.json`.
+4. اعمل Refresh لأي صفحة كانت مفتوحة قبل التثبيت، واكتب في أي حقل واضغط `Ctrl + \`.
 
-## 🖥️ نسخة الكمبيوتر (Windows)
+زيادات: كليك يمين على الكلام المحدد واختار "متشقلب: صلّح الكلام"، أو `Ctrl/Cmd + Shift + ,`.
+مش بتشتغل في صفحات `chrome://` ولا متجر كروم ولا Google Docs.
 
-1. نزّل وثبّت [AutoHotkey **v2**](https://www.autohotkey.com).
-2. نزّل `Motshakleb.ahk` ودبل كليك عليه. هتلاقي أيقونته في الـ tray وكده اشتغل.
-3. اكتب في أي برنامج واضغط `Ctrl + \`.
+### <a name="windows"></a>برنامج ويندوز
+1. نزّل `Motshakleb-Windows.exe` وشغّله. هتلاقيه في الـ tray.
+2. بيشتغل مع الويندوز تلقائي. كليك يمين على الأيقونة للإيقاف أو الخروج.
+3. اضغط `Ctrl + \` في أي برنامج. البرنامج بينسخ المحدد (أو بيحدد الحقل كله)، بيحوّله، بيلصقه ويرجّع الكليب بورد زي ما كان.
 
-<details>
-<summary>تشغيل مع الويندوز / عمل ملف exe</summary>
+ممكن ويندوز يطلّع تحذير SmartScreen لأن البرنامج جديد وغير موقّع: اضغط **More info** وبعدين **Run anyway**. لو برنامج شغال Administrator شغّل متشقلب Administrator كمان.
 
-**تشغيل مع الويندوز:** اضغط `Win + R` واكتب `shell:startup`، وحط اختصار (Shortcut) لـ `Motshakleb.ahk` في الفولدر ده.
+### <a name="mac"></a>برنامج ماك
+1. نزّل `Motshakleb-Mac.zip` وفك الضغط وحط `Motshakleb.app` في Applications.
+2. أول مرة: كليك يمين على البرنامج واختار **Open**.
+3. اسمح بصلاحية **Accessibility** لما الماك يطلبها (System Settings ثم Privacy & Security ثم Accessibility). البرنامج محتاجها عشان ينسخ ويلصق.
+4. اضغط `Ctrl + \` أو `Cmd + \` في أي برنامج. وفي أيقونة الشريط تقدر تخليه يشتغل مع تسجيل الدخول.
 
-**ملف exe:** افتح **Ahk2Exe** من قايمة Start (جوه فولدر AutoHotkey)، اختار `Motshakleb.ahk` كـ Source، وبعدين Convert.
+### سكربت ويندوز القديم (AutoHotkey)
+نزّل [AutoHotkey **v2**](https://www.autohotkey.com) واضغط دبل كليك على `Motshakleb.ahk`. فاضل للي بيفضّله. السكربت بيتجاهل `chrome.exe` عشان الكلام ما يتحولش مرتين لو الإضافة متركبة، وتقدر تغيّر ده بـ `excludedApps := []` في أول الملف.
 
-**السلوك:** بينسخ المحدد (أو بيحدد الحقل كله لو مفيش تحديد)، يحوّله، يلصقه، ويرجّع الكليببورد القديم.
+## خريطة الحروف
 
-</details>
-
-## ⌨️ الاختصارات
-
-| الاختصار | الاستخدام |
-|---|---|
-| `Ctrl + \` | الاختصار الأساسي |
-| `Ctrl + Shift + \` | بديل لو برنامج حاجز `Ctrl + \` |
-
-بيشتغلوا على الزرين `\` (الأساسي، والتاني اللي جنب Shift في بعض الكيبوردات).
-
-## ⚙️ إعدادات نسخة Windows
-
-في أول ملف `Motshakleb.ahk`:
-
-- `excludedApps := ["chrome.exe"]`: برامج الاختصار ما يشتغلش فيها. كروم مستثنى مبدئيًا علشان لو الإضافة متركبة ما يتحولش النص مرتين. لو عايز النسخة دي تشتغل في كروم كمان (مثلًا في Google Docs)، خلّيها `[]` وشيل الإضافة.
-
-## 🗺️ خريطة الكيبورد
-
-نفس ترتيب المفاتيح والصفوف في الكيبوردين (السطور مكتوبة من اليمين لليسار):
+نفس أماكن الأزرار على الكيبوردين (السطور مكتوبة من اليمين لليسار):
 
 ```
-عربي:       =-0987654321ذ
-            دجحخهعغفقثصض
-            \طكمنتالبيسش
-            ظزوةىلارؤءئ\
+عربي:     =-0987654321ذ
+          دجحخهعغفقثصض
+          \طكمنتالبيسش
+          ظزوةىلارؤءئ\
 
-إنجليزي:    =-0987654321`
-            ][poiuytrewq
-            \';lkjhgfdsa
-            /.,mnbvcxz\
+إنجليزي:  =-0987654321`
+          ][poiuytrewq
+          \';lkjhgfdsa
+          /.,mnbvcxz\
 ```
 
-- زرار `b` في الكيبورد العربي بيكتب **"لا"** (حرفين في زرار واحد)، فبيتحوّل لـ `b`.
+- زرار `b` في العربي بيكتب "لا" (حرفين على زرار واحد)، فبيرجع `b`.
 - حروف Shift المعروفة: `H` ⇄ أ، `Y` ⇄ إ، `N` ⇄ آ، `B` ⇄ لآ، `G` ⇄ لأ، `T` ⇄ لإ.
+- الاتجاه بيتحدد لوحده: لو أغلب الحروف عربي بيتحول لإنجليزي، غير كده بيتحول لعربي.
 
-## ⚠️ ملاحظات ومحدوديات
+## حدود معروفة
 
-- لو كتبت `ل` ثم `ا` منفصلين (زرارين `g` و`h`) شكلهم زي زرار `b`، فعند التحويل لإنجليزي هيرجعوا `b` مش `gh`.
-- رموز Shift التانية (غير اللي فوق) مش مضافة لسه.
-- نسخة Windows: لو البرنامج شغّال كـ Administrator لازم تشغّل السكربت كـ Administrator كمان.
-- بعض البرامج بتستخدم `Ctrl + \` لحاجة تانية (زي VS Code). استخدم `Ctrl + Shift + \` أو غيّر الاختصار في الكود.
+- كتابة ل وبعدها ا كزرارين (`g` و`h`) شكلها زي زرار `b`، فالرجوع بيدّي `b` مش `gh`.
+- رموز Shift التانية لسه مش متضافة.
 
-## 🔒 الخصوصية
+## الخصوصية
 
-الإضافة والسكربت شغالين على جهازك بس: مفيش أي اتصال بالإنترنت ولا تخزين لأي نص، والكود كله مفتوح تقدر تراجعه.
+كل حاجة بتشتغل على جهازك. مفيش أي كود اتصال بالإنترنت، ومفيش كلام بيتخزن أو بيتبعت. الكود مفتوح تقراه. كروم بيقول إن الإضافة "تقرأ وتعدل البيانات في كل المواقع" لأنها لازم تسمع الاختصار في كل صفحة، وده شغل أي إضافة كده.
 
-ملاحظة: إضافة كروم محتاجة تشتغل على كل المواقع علشان تسمع الاختصار وتعدّل النص اللي بتختاره، فكروم هيعرض إنها "بتقرأ وتعدّل البيانات على كل المواقع". ده شرط تقني للإضافات اللي بتشتغل في كل الصفحات، والإضافة نفسها ما فيهاش أي كود شبكة.
+## للمطورين
 
-## 🤝 المساهمة
+- `chrome-extension/`: إضافة Manifest V3.
+- `windows/app/`: برنامج ويندوز بلغة Go مع اختبارات للمحوّل (`go test ./core`).
+- `mac/`: برنامج ماك بلغة Swift.
+- `.github/workflows/build.yml`: بيبني التلاتة، ولما تعمل tag لإصدار بيرفعهم في الـ Release.
 
-أي تعديل أو اقتراح أهلًا بيه: افتح [Issue](../../issues) أو Pull Request.
-
-## 📄 الرخصة
+## الرخصة
 
 [MIT](LICENSE)
-
-</div>
