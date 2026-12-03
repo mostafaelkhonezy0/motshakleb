@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## v1.2.0
 - Extension for Firefox (`motshakleb-firefox.xpi`) and Safari (unsigned app plus Xcode project), plus install steps for Edge, Brave, Opera and Vivaldi (same Chromium zip).
 - `scripts/build-extensions.py` builds the packages. CI now tests the extension in real Chrome and Firefox.
 
