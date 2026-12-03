@@ -7,12 +7,12 @@
 **Typed in the wrong keyboard layout? Press one shortcut and the text fixes itself.**
 Arabic ⇄ English. Everything runs on your device.
 
-[![Latest release](https://img.shields.io/github/v/release/mostafaelkhonezy0/motshakleb?style=flat-square&color=ff5e4d&label=release)](../../releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/mostafaelkhonezy0/motshakleb?style=flat-square&color=35b2f2&label=release)](../../releases/latest)
 [![Build](https://img.shields.io/github/actions/workflow/status/mostafaelkhonezy0/motshakleb/build.yml?style=flat-square&label=build)](../../actions)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square)](LICENSE)
 
-[![Chrome extension](https://img.shields.io/badge/⬇_Chrome_extension-ff5e4d?style=for-the-badge)](../../releases/latest/download/motshakleb-chrome-extension.zip)
-[![Windows app](https://img.shields.io/badge/⬇_Windows_app-5b4bdb?style=for-the-badge)](../../releases/latest/download/Motshakleb-Windows.exe)
+[![Chrome extension](https://img.shields.io/badge/⬇_Chrome_extension-35b2f2?style=for-the-badge)](../../releases/latest/download/motshakleb-chrome-extension.zip)
+[![Windows app](https://img.shields.io/badge/⬇_Windows_app-1b8fd6?style=for-the-badge)](../../releases/latest/download/Motshakleb-Windows.exe)
 [![Mac app](https://img.shields.io/badge/⬇_Mac_app-111111?style=for-the-badge)](../../releases/latest/download/Motshakleb-Mac.zip)
 
 [العربية](README.md) · [All releases](../../releases) · [Report an issue](../../issues)
