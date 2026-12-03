@@ -13,7 +13,7 @@ Arabic ⇄ English. Everything runs on your device.
 
 [![Chrome extension](https://img.shields.io/badge/⬇_Chrome_extension-35b2f2?style=for-the-badge)](../../releases/latest/download/motshakleb-chrome-extension.zip)
 [![Windows app](https://img.shields.io/badge/⬇_Windows_app-1b8fd6?style=for-the-badge)](../../releases/latest/download/Motshakleb-Windows.exe)
-[![Mac app](https://img.shields.io/badge/⬇_Mac_app-111111?style=for-the-badge)](../../releases/latest/download/Motshakleb-Mac.zip)
+[![Mac app](https://img.shields.io/badge/⬇_Mac_app-111111?style=for-the-badge)](../../releases/latest/download/Motshakleb-Mac.dmg)
 
 [العربية](README.md) · [All releases](../../releases) · [Report an issue](../../issues)
 
@@ -31,7 +31,7 @@ Arabic ⇄ English. Everything runs on your device.
 | **Firefox extension** | Firefox (Windows, Mac, Linux) | `motshakleb-firefox.xpi` |
 | **Safari extension** | Safari on Mac (unsigned, see below) | `Motshakleb-Safari.zip` or `Motshakleb-Safari-Xcode-project.zip` |
 | **Windows app** | Every Windows program | `Motshakleb-Windows.exe` |
-| **Mac app** | Every Mac program | `Motshakleb-Mac.zip` |
+| **Mac app** | Every Mac program | `Motshakleb-Mac.dmg` |
 
 All files are on the [Releases](../../releases) page.
 
@@ -62,7 +62,7 @@ It does not work on `chrome://` pages, the Chrome Web Store or Google Docs (canv
 Windows may show a SmartScreen warning for a new unsigned app: choose **More info**, then **Run anyway**. If a program runs as Administrator, run Motshakleb as Administrator too.
 
 ### <a name="mac"></a>Mac app
-1. Download `Motshakleb-Mac.zip`, unzip it and move `Motshakleb.app` to Applications.
+1. Download `Motshakleb-Mac.dmg`, open it and drag Motshakleb to the Applications folder.
 2. The first time, right-click the app and choose **Open**.
 3. Allow **Accessibility** when macOS asks (System Settings, Privacy & Security, Accessibility). The app needs it to copy and paste for you.
 4. Press `Ctrl + \` or `Cmd + \` in any program. The menu bar icon lets you start it at login.
