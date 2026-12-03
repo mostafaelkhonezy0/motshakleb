@@ -144,15 +144,22 @@
     catch (e) { toast('متشقلب: ' + fixed); }
   }
 
-  // ---------- الاختصار: Ctrl + \ ----------
-  window.addEventListener('keydown', function (e) {
-    const isBackslash = e.code === 'Backslash' || e.code === 'IntlBackslash' || e.key === '\\';
-    if (!(e.ctrlKey && !e.altKey && !e.metaKey && isBackslash)) return;
-    e.preventDefault();
-    e.stopPropagation();
+  function run() {
     const el = activeElement();
     if (isTextInput(el)) replaceInInput(el);
     else if (el && el.isContentEditable) replaceInEditable(el);
     else copyConverted();
+  }
+  try {
+    chrome.runtime.onMessage.addListener((msg) => { if (msg && msg.motshakleb === 'fix') run(); });
+  } catch (e) {}
+
+  // ---------- الاختصار: Ctrl + \ (أو Cmd + \ على الماك) ----------
+  window.addEventListener('keydown', function (e) {
+    const isBackslash = e.code === 'Backslash' || e.code === 'IntlBackslash' || e.key === '\\';
+    if (!((e.ctrlKey || e.metaKey) && !e.altKey && isBackslash)) return;
+    e.preventDefault();
+    e.stopPropagation();
+    run();
   }, true);
 })();
