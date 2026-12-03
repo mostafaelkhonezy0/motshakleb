@@ -7,13 +7,13 @@
 **كتبت بلغة الكيبورد الغلط؟ اضغط اختصار واحد والكلام يتصلّح لوحده.**
 عربي ⇄ إنجليزي. كل حاجة بتشتغل على جهازك.
 
-[![آخر إصدار](https://img.shields.io/github/v/release/mostafaelkhonezy0/motshakleb?style=flat-square&color=ff5e4d&label=release)](../../releases/latest)
-[![البناء](https://img.shields.io/github/actions/workflow/status/mostafaelkhonezy0/motshakleb/build.yml?style=flat-square&label=build)](../../actions)
+[![Latest release](https://img.shields.io/github/v/release/mostafaelkhonezy0/motshakleb?style=flat-square&color=ff5e4d&label=release)](../../releases/latest)
+[![Build](https://img.shields.io/github/actions/workflow/status/mostafaelkhonezy0/motshakleb/build.yml?style=flat-square&label=build)](../../actions)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square)](LICENSE)
 
-[![إضافة كروم](https://img.shields.io/badge/⬇_إضافة_كروم-ff5e4d?style=for-the-badge)](../../releases/latest/download/motshakleb-chrome-extension.zip)
-[![برنامج ويندوز](https://img.shields.io/badge/⬇_برنامج_ويندوز-5b4bdb?style=for-the-badge)](../../releases/latest/download/Motshakleb-Windows.exe)
-[![برنامج ماك](https://img.shields.io/badge/⬇_برنامج_ماك-111111?style=for-the-badge)](../../releases/latest/download/Motshakleb-Mac.zip)
+[![Chrome extension](https://img.shields.io/badge/⬇_Chrome_extension-ff5e4d?style=for-the-badge)](../../releases/latest/download/motshakleb-chrome-extension.zip)
+[![Windows app](https://img.shields.io/badge/⬇_Windows_app-5b4bdb?style=for-the-badge)](../../releases/latest/download/Motshakleb-Windows.exe)
+[![Mac app](https://img.shields.io/badge/⬇_Mac_app-111111?style=for-the-badge)](../../releases/latest/download/Motshakleb-Mac.zip)
 
 [English](README.en.md) · [كل الإصدارات](../../releases) · [بلّغ عن مشكلة](../../issues)
 
