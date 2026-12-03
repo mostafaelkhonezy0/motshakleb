@@ -32,7 +32,6 @@ Arabic ⇄ English. Everything runs on your device.
 | **Safari extension** | Safari on Mac (unsigned, see below) | `Motshakleb-Safari.zip` or `Motshakleb-Safari-Xcode-project.zip` |
 | **Windows app** | Every Windows program | `Motshakleb-Windows.exe` |
 | **Mac app** | Every Mac program | `Motshakleb-Mac.zip` |
-| Windows script (old) | Needs AutoHotkey v2 | `Motshakleb.ahk` |
 
 All files are on the [Releases](../../releases) page.
 
@@ -68,8 +67,6 @@ Windows may show a SmartScreen warning for a new unsigned app: choose **More inf
 3. Allow **Accessibility** when macOS asks (System Settings, Privacy & Security, Accessibility). The app needs it to copy and paste for you.
 4. Press `Ctrl + \` or `Cmd + \` in any program. The menu bar icon lets you start it at login.
 
-### Old Windows script (AutoHotkey)
-Install [AutoHotkey **v2**](https://www.autohotkey.com) and double-click `Motshakleb.ahk`. It is kept for people who prefer it. The script ignores `chrome.exe` by default so text is not converted twice when the extension is installed. Set `excludedApps := []` at the top to change that.
 
 ## Layout map
 
