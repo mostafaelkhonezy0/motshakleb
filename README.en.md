@@ -12,6 +12,8 @@
 
 [![Download Chrome extension](https://img.shields.io/badge/⬇_Chrome_extension-ff5e4d?style=for-the-badge)](../../releases/latest/download/motshakleb-chrome-extension.zip)
 [![Download Windows script](https://img.shields.io/badge/⬇_Windows_script-5b4bdb?style=for-the-badge)](../../releases/latest/download/Motshakleb.ahk)
+[![Download Windows app](https://img.shields.io/badge/⬇_Windows_app_(.exe)-5b4bdb?style=for-the-badge)](../../releases/latest/download/Motshakleb-Windows.exe)
+[![Download Mac app](https://img.shields.io/badge/⬇_Mac_app-111111?style=for-the-badge)](../../releases/latest/download/Motshakleb-Mac.zip)
 
 [العربية](README.md) · [All releases](../../releases) · [Report an issue](../../issues)
 
@@ -93,3 +95,11 @@ Note: the Chrome extension has to run on every site to listen for the shortcut a
 ## License
 
 [MIT](LICENSE)
+
+
+## Standalone apps (no AutoHotkey needed)
+
+- **Windows:** download `Motshakleb-Windows.exe` and run it. It sits in the tray, starts with Windows by default (right-click the tray icon to turn that off or quit), and works in any program with `Ctrl + \` (or `Ctrl + Shift + \`).
+- **Mac:** download `Motshakleb-Mac.zip`, unzip, move `Motshakleb.app` to Applications. The first time, right-click it and choose Open. Allow **Accessibility** when macOS asks (System Settings > Privacy & Security > Accessibility), so the app can copy and paste for you. Shortcut: `Ctrl + \` or `Cmd + \`.
+- **Mac browser extension:** the same `chrome-extension` folder works in Chrome, Edge and Brave on Mac (`Cmd + \` or `Ctrl + \`). In Chrome there is also a right-click item "متشقلب: صلّح الكلام".
+- Chrome extension: if it seems to do nothing, refresh the tab (tabs opened before you installed it need one refresh), and note it does not work on `chrome://` pages or the Chrome Web Store.
