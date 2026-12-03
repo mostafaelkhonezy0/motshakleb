@@ -13,7 +13,7 @@
 
 [![Chrome extension](https://img.shields.io/badge/⬇_Chrome_extension-35b2f2?style=for-the-badge)](../../releases/latest/download/motshakleb-chrome-extension.zip)
 [![Windows app](https://img.shields.io/badge/⬇_Windows_app-1b8fd6?style=for-the-badge)](../../releases/latest/download/Motshakleb-Windows.exe)
-[![Mac app](https://img.shields.io/badge/⬇_Mac_app-111111?style=for-the-badge)](../../releases/latest/download/Motshakleb-Mac.zip)
+[![Mac app](https://img.shields.io/badge/⬇_Mac_app-111111?style=for-the-badge)](../../releases/latest/download/Motshakleb-Mac.dmg)
 
 [English](README.en.md) · [كل الإصدارات](../../releases) · [بلّغ عن مشكلة](../../issues)
 
@@ -31,7 +31,7 @@
 | **إضافة Firefox** | Firefox | `motshakleb-firefox.xpi` |
 | **إضافة Safari** | Safari على الماك (غير موقّعة، التفاصيل تحت) | `Motshakleb-Safari.zip` أو `Motshakleb-Safari-Xcode-project.zip` |
 | **برنامج ويندوز** | كل برامج ويندوز | `Motshakleb-Windows.exe` |
-| **برنامج ماك** | كل برامج الماك | `Motshakleb-Mac.zip` |
+| **برنامج ماك** | كل برامج الماك | `Motshakleb-Mac.dmg` |
 
 كل الملفات في صفحة [الإصدارات](../../releases).
 
@@ -62,7 +62,7 @@
 ممكن ويندوز يطلّع تحذير SmartScreen لأن البرنامج جديد وغير موقّع: اضغط **More info** وبعدين **Run anyway**. لو برنامج شغال Administrator شغّل متشقلب Administrator كمان.
 
 ### <a name="mac"></a>برنامج ماك
-1. نزّل `Motshakleb-Mac.zip` وفك الضغط وحط `Motshakleb.app` في Applications.
+1. نزّل `Motshakleb-Mac.dmg` وافتحه واسحب `Motshakleb` على فولدر Applications.
 2. أول مرة: كليك يمين على البرنامج واختار **Open**.
 3. اسمح بصلاحية **Accessibility** لما الماك يطلبها (System Settings ثم Privacy & Security ثم Accessibility). البرنامج محتاجها عشان ينسخ ويلصق.
 4. اضغط `Ctrl + \` أو `Cmd + \` في أي برنامج. وفي أيقونة الشريط تقدر تخليه يشتغل مع تسجيل الدخول.
