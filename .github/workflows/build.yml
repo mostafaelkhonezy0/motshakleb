@@ -22,7 +22,7 @@ jobs:
         with: { name: Motshakleb-Windows, path: Motshakleb-Windows.exe }
 
   mac:
-    runs-on: macos-latest
+    runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
       - name: Build universal app
